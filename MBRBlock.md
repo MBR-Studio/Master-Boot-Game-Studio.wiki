@@ -38,7 +38,7 @@ https://music.163.com/#/song?id=403012527
       "description":"MBR Resource Pack"
     }
  }`
-### MBRBlock Developer Preview 0.0.3
+### MBRBlock Developer Preview 0.0.5
 本周推出，敬请期待
 ## 已知问题
 ### MBRBlock Insider Preview 0.0.4
